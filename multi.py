@@ -9,6 +9,13 @@ GROUPS=(FILES[:1],FILES[1:])
 def save(path,data):
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2))
 def call(d,name,msg,budget):
+    if name in ('worker0','worker1') and '--resume-workers' in sys.argv:
+        cache=BASE/'runs'/sys.argv[sys.argv.index('--resume-workers')+1]/d.name
+        if json.loads((d/'plans.json').read_text())!=json.loads((cache/'plans.json').read_text()): raise ValueError('different plans')
+        saved=json.loads((cache/(name+'.api')).read_text())
+        saved['from_batch']=cache.parent.name
+        save(d/(name+'.api'),saved)
+        return saved['choices'][0]['message']['content']
     body=dict(model='qwen',temperature=0,seed=42,max_tokens=budget,messages=[dict(role='user',content=msg)],response_format={'type':'json_object'},chat_template_kwargs={'enable_thinking':False})
     req=http.Request('http://127.0.0.1:18437/v1/chat/completions',data=json.dumps(body).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+(BASE.parent/'qwen/.api-key').read_text().strip()})
     start=time.time()
@@ -33,7 +40,7 @@ Fix all defects in your assigned files, including unrelated regressions. Other f
             for e in sorted([e for e in es if e['file']==f],key=lambda e:-e['start']):
                 x,y=e['start'],e['end']
                 if not 1<=x<=y<prev or not isinstance(e['lines'],list) or not all(isinstance(l,str) for l in e['lines']):raise ValueError('bad range')
-                lines[x-1:y]=e['lines']
+                lines[x-1:y]=[part for value in e['lines'] for part in (value.splitlines() or [''])]
                 prev=x
             out[f]=lines
         if any(e['file'] not in scope for e in es):raise ValueError('out of scope')
@@ -100,4 +107,3 @@ if __name__=='__main__':
         except Exception:
             traceback.print_exc()
             (out/(row['instance_id'][-8:]+'.error')).write_text(traceback.format_exc())
-
