@@ -1,0 +1,50 @@
+{
+ "repository_columns": [
+  "repository",
+  "runs",
+  "success",
+  "mean_target_pct",
+  "incomplete_or_unverified"
+ ],
+ "repositories": [
+  [
+   "swesmith/jd__tenacity.0d40e76f",
+   126,
+   3,
+   14.95,
+   10
+  ],
+  [
+   "swesmith/pytest-dev__iniconfig.16793ead",
+   234,
+   36,
+   46.17,
+   27
+  ]
+ ],
+ "status": {
+  "scored": 323,
+  "IndentationError": 24,
+  "SyntaxError": 7,
+  "NameError": 2,
+  "other_incomplete": 3,
+  "AttributeError": 1
+ },
+ "prior_pilot_rows": [
+  998,
+  1005
+ ],
+ "duplicate_prompt_rows": [
+  [
+   1068,
+   1071
+  ]
+ ],
+ "planner": "Qwen2.5-3B-Instruct Q4_K_M",
+ "executor": "Qwen3.8-27B-UD-Q4_K_M",
+ "seeds": [
+  1709,
+  2879,
+  3559
+ ]
+}

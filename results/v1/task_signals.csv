@@ -1,0 +1,21 @@
+﻿row_index,instance,repository,prompt_group,seen_in_pilot,target_count,passes,min_passes_of_3,max_passes_of_3,pass_leaders,avg_fixed_low,avg_fixed_high,patches,invalid_edits,missing_tests,signal
+988,pytest-dev__iniconfig.16793ead.combine_module__bs4bba0y,swesmith/pytest-dev__iniconfig.16793ead,2ae240539964f8168f7ddca00a5e4651594fca0e07c58c98f3ae9cef3df28424,0,7,0,0,0,,0.1905,0.4762,12,1,1,partial_diff
+989,pytest-dev__iniconfig.16793ead.combine_module__do756vkd,swesmith/pytest-dev__iniconfig.16793ead,ec645c0d7176221dd5a2266700d7d1f554a16285b88fb9465ed889f90df532c1,0,7,0,0,0,,0.0952,0.7143,14,5,5,partial_diff
+990,pytest-dev__iniconfig.16793ead.combine_module__ehk1bgtm,swesmith/pytest-dev__iniconfig.16793ead,4c697007103e0306217c1f77553c32c38ea038088fef7687473174554ad57bb5,0,7,0,0,0,,0.5238,0.8095,12,3,0,partial_diff
+992,pytest-dev__iniconfig.16793ead.combine_module__irzgribi,swesmith/pytest-dev__iniconfig.16793ead,7c7bc921a0a9533cd2a59e0606dc1728b092b0831ecdf2c7840911855e438c64,0,18,0,0,0,,0.0,0.5741,16,9,1,partial_diff
+994,pytest-dev__iniconfig.16793ead.combine_module__lxshiekf,swesmith/pytest-dev__iniconfig.16793ead,121d10764752212c2f254db9c80de1f2271736d99111547425a1afae7d11dc6a,0,2,13,1,3,994-1 994-3 994-5,0.5,1.0,12,5,2,pass_diff
+995,pytest-dev__iniconfig.16793ead.combine_module__of7x8cgv,swesmith/pytest-dev__iniconfig.16793ead,7f2cc41165b8822a018689071e3310a837db67114ec86d522d33b1491cd3a8ae,0,8,0,0,0,,0.125,0.5,15,1,0,partial_diff
+996,pytest-dev__iniconfig.16793ead.combine_module__pqd78cz1,swesmith/pytest-dev__iniconfig.16793ead,e7e0b8ce9a3dc01074a2d02be4083cecfa15ae85eaf0208101ea6f8d43ed062e,0,7,0,0,0,,0.0,0.8571,17,4,6,partial_diff
+997,pytest-dev__iniconfig.16793ead.combine_module__px2ksi6p,swesmith/pytest-dev__iniconfig.16793ead,fd8ba164ca881278e8e31db7e2fada6f6c8de810d9b279dce3a0bcdf2e4d2c53,0,12,12,0,3,997-4 997-5,0.3889,1.0,8,4,1,pass_diff
+998,pytest-dev__iniconfig.16793ead.combine_module__qvvm0oht,swesmith/pytest-dev__iniconfig.16793ead,9941a0c64c80ffc0f75817e3243f6da5b4b0a5674988bd1826313ac25510a77b,1,13,3,0,1,998-2 998-3 998-4,0.5641,0.8718,15,8,2,pass_diff
+999,pytest-dev__iniconfig.16793ead.combine_module__sxsvwi72,swesmith/pytest-dev__iniconfig.16793ead,3b6341fea77262b074d0ee3025271b75d78b7f1dd8623ab1f4b35ab494fd3899,0,14,0,0,0,,0.0476,0.5,13,12,2,partial_diff
+1003,pytest-dev__iniconfig.16793ead.combine_module__u21zij0p,swesmith/pytest-dev__iniconfig.16793ead,76d17e12d8845cc0da4fd5ce7272f0846fdc2df9d6f0b260e341aac86b3c6587,0,18,0,0,0,,0.037,0.3519,17,6,2,partial_diff
+1004,pytest-dev__iniconfig.16793ead.combine_module__wu73dhy3,swesmith/pytest-dev__iniconfig.16793ead,27d9c72e8035eb8b8e08c66911790fcc0a914d9e9b6979beb102c1f61ac35c7e,0,21,0,0,0,,0.0,0.1587,12,2,4,partial_diff
+1005,pytest-dev__iniconfig.16793ead.combine_module__x9y4fs8b,swesmith/pytest-dev__iniconfig.16793ead,ef808aae03f09da8ca8e83bab70e6e8e7c09f345d3ea487b427a59ad61801bfe,1,23,8,0,3,1005-0 1005-1,0.3333,1.0,10,7,1,pass_diff
+1066,jd__tenacity.0d40e76f.combine_module__31gyysk9,swesmith/jd__tenacity.0d40e76f,74bc303d03d7efad478929e1bd3bd0a40154e176c9d323937b42573f9e7bae73,0,15,0,0,0,,0.0444,0.0667,17,4,0,partial_diff
+1067,jd__tenacity.0d40e76f.combine_module__7f90zoga,swesmith/jd__tenacity.0d40e76f,672d61571c683a3bf41075a11c5a87027adfad8b0038507da72bd6f0cc918273,0,15,0,0,0,,0.0444,0.0667,8,3,1,partial_diff
+1068,jd__tenacity.0d40e76f.combine_module__jua0momz,swesmith/jd__tenacity.0d40e76f,b0b51d6d261701269876113ccb726ed0ee65d7b0448db46b594983a9e34ac038,0,15,0,0,0,,0.0444,0.0667,12,6,0,partial_diff
+1069,jd__tenacity.0d40e76f.combine_module__nakua4hv,swesmith/jd__tenacity.0d40e76f,7ca6b0db49cad872a04be35928a2b0f5ff14a1f469bdb78bcdc65a0118246ff1,0,15,0,0,0,,0.0444,0.0667,6,2,2,partial_diff
+1070,jd__tenacity.0d40e76f.combine_module__nbe3ab8d,swesmith/jd__tenacity.0d40e76f,b612a944bba05efbe6e87bb70928588d654eb74b7e3a6bdb1297317c892b4697,0,15,0,0,0,,0.0222,0.0667,15,4,2,partial_diff
+1071,jd__tenacity.0d40e76f.combine_module__xor0ajnm,swesmith/jd__tenacity.0d40e76f,b0b51d6d261701269876113ccb726ed0ee65d7b0448db46b594983a9e34ac038,0,15,0,0,0,,0.0444,0.0667,7,3,1,partial_diff
+1072,jd__tenacity.0d40e76f.combine_module__yjmtlc2r,swesmith/jd__tenacity.0d40e76f,69528c5bad905d804af1cfb28828339f023e302a298f620e14394c214cce1496,0,10,3,0,1,1072-3 1072-4 1072-5,0.3,0.9333,18,10,4,pass_diff
