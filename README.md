@@ -2,6 +2,8 @@
 
 研究固定执行模型与预算下，团队职责、并行开发、审查和测试反馈如何影响真实仓库任务的验收结果。
 
+- [V3 研究结论与采集协议](RESEARCH_V3.md) · [历史指标](HISTORY_V3.md) · [配对置信区间](PAIRED_V3.md)
+- [V2 验收及预测器](V2_REPORT.md)
 - [360 次采集结果](results/v1/README.md) 和 [采集复现说明](COLLECTION.md)
 - [多模块实验与复现](MULTI.md)
 - [首轮运行手册与隔离限制](RUNBOOK.md)
