@@ -1,0 +1,32 @@
+{
+  "version": "B4.1",
+  "cap": 4000,
+  "seeds": [
+    1709,
+    2879,
+    3559
+  ],
+  "arms": [
+    "solo",
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "target": [
+    3582,
+    37298,
+    19719,
+    13036,
+    37296,
+    17448,
+    11932,
+    1024
+  ],
+  "random_main": 6,
+  "random_extra": 2,
+  "draw": 42719,
+  "planner_attempts": 3,
+  "planner_temperature": 0.35,
+  "planner_limit": 360
+}
