@@ -26,7 +26,7 @@ def check(job,r):
     assert sum(a['usage']['completion_tokens'] for a in calls)==r['generated']<=c
     assert sum(a['usage']['prompt_tokens'] for a in calls)==r['prompt']
     assert len(calls)<=10 and all(a['usage']['completion_tokens']<=a['limit'] for a in calls)
-    assert r['components']==list(components(r['fixed'],len(ft),r['regress'],len(pt),r['generated']+r['prompt'],r['seconds'],True,r['changed']))
+    assert list(r['components'])==list(components(r['fixed'],len(ft),r['regress'],len(pt),r['generated']+r['prompt'],r['seconds'],True,r['changed']))
     assert abs(score(r['components'])-r['reward'])<1e-9
 
 def health():
