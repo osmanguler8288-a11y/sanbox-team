@@ -124,7 +124,18 @@ def work(job,port):
             root=Path(tmp);init(root)
             for n,v in src.items():(root/n).write_text('\n'.join(v)+'\n')
             got,log,rc=eval_tests(root,row['checked_tests'])
-        if rc not in (0,1,2,99) or 'INTERNALERROR>' in log:raise RuntimeError('test infrastructure')
+        # Candidate import errors or worker termination may prevent collection.
+        # Confirm the unchanged fixture before using the existing missing-test path.
+        if rc not in (0,1,2,99) or 'INTERNALERROR>' in log:
+            save(d/(tag+'.failure'),dict(rc=rc,log=log))
+            candidate_failure=rc==-9 or (rc==4 and 'ERROR ' in log and ' - ' in log)
+            if not candidate_failure or 'INTERNALERROR>' in log or tag in ('baseline','replay','control'):
+                raise RuntimeError('test infrastructure')
+            control,_=run(orig,'control')
+            ft=set(row['FAIL_TO_PASS'])
+            if control!={k:('failed' if k in ft else 'passed') for k in row['checked_tests']}:
+                raise RuntimeError('invalid test environment')
+            got={}
         save(d/(tag+'.rc'),rc)
         (d/(tag+'.log')).write_text(log)
         save(d/(tag+'.tests'),got)
